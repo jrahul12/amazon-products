@@ -1,0 +1,54 @@
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-md-6 offset-md-3">
+      <div class="card shadow">
+        <div class="card-body">
+
+          <div class="d-flex align-items-center mb-3">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/2331/2331941.png"
+              height="28"
+              class="me-2"
+              alt="Cash on Delivery">
+            <h5 class="mb-0">Cash on Delivery</h5>
+          </div>
+
+          <form #codForm="ngForm">
+
+            <div class="alert alert-warning">
+              <strong>Pay at your doorstep.</strong><br>
+              Please keep exact change ready at the time of delivery.
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Delivery Address</label>
+            </div>
+
+            <div class="alert alert-light">
+              <strong>Amount Payable:</strong>
+              ₹{{ getData?.final_price || 499 }}
+            </div>
+
+            <div class="mb-3 text-muted small">
+              ₹40 Cash on Delivery fee may apply.
+            </div>
+
+            <button
+              type="button" (click)="onSubmit()"
+              class="btn btn-success w-100 mb-2">
+              Place Order
+            </button>
+
+            <button
+              type="button" (click)="onCancel()"
+              class="btn btn-outline-danger w-100">
+              Cancel
+            </button>
+
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

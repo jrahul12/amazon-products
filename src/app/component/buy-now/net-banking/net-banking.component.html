@@ -1,0 +1,90 @@
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-md-6 offset-md-3">
+      <div class="card shadow">
+        <div class="card-body">
+
+          <div class="d-flex align-items-center mb-3">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/483/483345.png"
+              height="28"
+              class="me-2"
+              alt="Net Banking">
+            <h5 class="mb-0">Pay using Net Banking</h5>
+          </div>
+
+          <form #netBankForm="ngForm">
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Popular Banks</label>
+
+              <div class="row g-2">
+                <div class="col-6">
+                  <label class="bank-tile">
+                    <input type="radio" name="bank" ngModel required value="HDFC">
+                    <span>HDFC Bank</span>
+                  </label>
+                </div>
+
+                <div class="col-6">
+                  <label class="bank-tile">
+                    <input type="radio" name="bank" ngModel required value="ICICI">
+                    <span>ICICI Bank</span>
+                  </label>
+                </div>
+
+                <div class="col-6">
+                  <label class="bank-tile">
+                    <input type="radio" name="bank" ngModel required value="SBI">
+                    <span>SBI</span>
+                  </label>
+                </div>
+
+                <div class="col-6">
+                  <label class="bank-tile">
+                    <input type="radio" name="bank" ngModel required value="AXIS">
+                    <span>Axis Bank</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Other Banks</label>
+              <select
+                class="form-control"
+                name="otherBank"
+                ngModel>
+                <option value="">-- Select Bank --</option>
+                <option>Kotak Mahindra Bank</option>
+                <option>Yes Bank</option>
+                <option>IndusInd Bank</option>
+                <option>Punjab National Bank</option>
+                <option>Bank of Baroda</option>
+              </select>
+            </div>
+
+            <div class="alert alert-light">
+              <strong>Amount Payable:</strong> 
+            </div>
+
+            <button
+              type="button"
+              class="btn btn-success w-100 mb-2" (click)="onSubmit()"
+              [disabled]="netBankForm.invalid">
+              Pay Now
+            </button>
+
+            <button
+              type="button" (click)="onCancel()"
+              class="btn btn-outline-danger w-100">
+              Cancel
+            </button>
+
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

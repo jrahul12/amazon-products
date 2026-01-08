@@ -1,0 +1,84 @@
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-body">
+
+                    <h4 class="text-center mb-4">Create New Account</h4>
+
+                    <form #registerForm="ngForm">
+
+                        <div class="mb-3">
+                            <label>Full Name</label>
+                            <input type="text" class="form-control" name="fullName" ngModel required #fullName="ngModel"
+                                placeholder="Enter full name">
+
+                            <small class="text-danger" *ngIf="fullName.touched && fullName.invalid">
+                                Full name is required
+                            </small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Email</label>
+                            <input type="email" class="form-control" name="email" ngModel required email
+                                #email="ngModel" placeholder="Enter email">
+
+                            <small class="text-danger" *ngIf="email.touched && email.invalid">
+                                Valid email is required
+                            </small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Mobile Number</label>
+                            <input type="tel" class="form-control" name="mobile" ngModel required minlength="10"
+                                maxlength="10" #mobile="ngModel" placeholder="Enter mobile number">
+
+                            <small class="text-danger" *ngIf="mobile.touched && mobile.invalid">
+                                Enter valid 10-digit mobile number
+                            </small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Password</label>
+                            <input type="password" class="form-control" name="password" ngModel required minlength="6"
+                                #password="ngModel" placeholder="Create password">
+
+                            <small class="text-danger" *ngIf="password.touched && password.invalid">
+                                Minimum 6 characters required
+                            </small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Confirm Password</label>
+                            <input type="password" class="form-control" name="confirmPassword" ngModel required
+                                placeholder="Confirm password">
+                        </div>
+
+                        <div class="form-check mb-3">
+                            <input type="checkbox" class="form-check-input" name="terms" ngModel required
+                                #terms="ngModel">
+                            <label class="form-check-label">
+                                I agree to the Terms & Conditions
+                            </label>
+
+                            <small class="text-danger d-block" *ngIf="terms.touched && terms.invalid">
+                                You must accept terms
+                            </small>
+                        </div>
+
+                        <button (click)="Already()" type="submit" class="btn btn-success w-100" [disabled]="registerForm.invalid">
+                            Register
+                        </button>
+
+                    </form>
+
+                    <div style="cursor: pointer;" class="text-center mt-3">
+                        Already have an account?
+                        <a (click)="Already()">Login</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

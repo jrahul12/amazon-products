@@ -1,0 +1,11 @@
+.payment-card {
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 1px solid #e0e0e0;
+}
+
+.payment-card:hover {
+  border-color: #2874f0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}

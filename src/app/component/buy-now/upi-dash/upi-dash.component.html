@@ -1,0 +1,49 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-6 offset-md-3">
+            <div class="card shadow">
+                <div class="card-body">
+
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-gringotts/images/upi.svg"
+                            height="28" class="me-2" alt="UPI" />
+                        <h5 class="mb-0">Pay using UPI</h5>
+                    </div>
+
+                    <form #upiForm="ngForm">
+
+                        <div class="form-group mb-2">
+                            <label>UPI ID</label>
+
+                            <div class="d-flex">
+                                <input type="text" class="form-control me-2" name="upiId" ngModel required
+                                    #upiCtrl="ngModel" placeholder="example@upi" />
+
+                                <button type="button" class="btn btn-outline-primary" [disabled]="upiCtrl.invalid">
+                                    Verify
+                                </button>
+                            </div>
+
+                            <small class="text-danger" *ngIf="upiCtrl.touched && upiCtrl.invalid">
+                                UPI ID is required
+                            </small>
+                        </div>
+
+                        <div class="alert alert-light mt-3">
+                            <strong>Amount:</strong>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <button (click)="onSubmit()" type="button" class="btn btn-success"
+                                [disabled]="upiForm.invalid">Process To
+                                Payment
+                            </button>
+                            <button (click)="onCancel()" class="btn btn-danger">cancel
+                            </button>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

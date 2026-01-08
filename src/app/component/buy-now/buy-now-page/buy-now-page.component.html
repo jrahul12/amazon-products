@@ -1,0 +1,65 @@
+<div class="container mt-5">
+  <div class="row g-3">
+
+    <div class="col-md-4">
+      <div class="card payment-card" (click)="onUpi()">
+        <div class="card-body">
+          <div class="d-flex align-items-center gap-2">
+            <img src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-gringotts/images/upi.svg" height="24">
+            <h5 class="mb-0">UPI</h5>
+          </div>
+          <p class="mt-2 mb-1">Pay by any UPI app</p>
+          <p class="text-success mb-0">Get up to 20% cashback · 4 offers applied</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card payment-card" (click)="onDebit()">
+        <div class="card-body">
+          <div class="d-flex align-items-center gap-2">
+            <img src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-gringotts/images/card.svg" height="24">
+            <h5 class="mb-0">Credit / Debit / ATM</h5>
+          </div>
+          <p class="mt-2 mb-1">Add and secure cards as per RBI guidelines</p>
+          <p class="text-success mb-0">Get up to 5% cashback · 2 offers applied</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card payment-card" (click)="onEmi()">
+        <div class="card-body">
+          <div class="d-flex align-items-center gap-2">
+            <img src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-gringotts/images/emi-header-08092023.svg" height="24">
+            <h5 class="mb-0">EMI</h5>
+          </div>
+          <p class="mt-2 mb-1">Debit & Cardless EMI on HDFC Bank</p>
+          <p class="text-muted mb-0">No offers available</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card payment-card" (click)="onNetBank()">
+        <div class="card-body d-flex align-items-center gap-2">
+          <img src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-gringotts/images/net-banking-08092023.svg" height="24">
+          <h5 class="mb-0">Net Banking</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card payment-card" (click)="onCashOn()">
+        <div class="card-body d-flex align-items-center gap-2">
+          <img src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-gringotts/images/cash-icon.svg" height="24">
+          <h5 class="mb-0">Cash on Delivery</h5>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="text-end mt-4">
+    <button class="btn btn-danger btn-sm" (click)="onCancel()">Cancel</button>
+  </div>
+</div>

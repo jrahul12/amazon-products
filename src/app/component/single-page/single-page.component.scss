@@ -1,0 +1,33 @@
+.discount {
+    background-color: red;
+    padding: 1px;
+    border-radius: 15px;
+    color: black;
+}
+.main-img {
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.thumbnail-img {
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    height: 80px;
+}
+
+.thumbnail-img:hover {
+    border-color: #198754;
+    transform: scale(1.05);
+}
+
+.thumbnail-img.active {
+    border-color: #dc3545;
+}
+.btn-group-custom {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}

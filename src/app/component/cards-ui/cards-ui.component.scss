@@ -1,0 +1,96 @@
+.product-card {
+  height: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.product-card .badge {
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: 20px;
+}
+
+.product-card img {
+  object-fit: contain;
+  transition: transform 0.4s ease;
+  width: 100%;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+.card-content {
+  padding: 12px 8px;
+}
+
+.card-content h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.description {
+  font-size: 14px;
+  color: #666;
+}
+
+.product-card h4 strong {
+  color: #2e7d32;
+  font-size: 18px;
+}
+
+.product-card del {
+  color: #999;
+  font-size: 14px;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 4px;
+}
+
+@media (max-width: 768px) {
+  .col-md-3 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+.product-card {
+  height: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-content {
+  padding: 12px 8px;
+  flex: 1;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 4px;
+
+  margin-top: auto;
+}
+
+@media (max-width: 576px) {
+  .col-md-3 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}

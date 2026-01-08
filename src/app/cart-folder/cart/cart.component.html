@@ -1,0 +1,55 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-8 offset-md-2">
+
+            <h2 class="text-center mb-4">🛒 Shopping Cart</h2>
+
+            <div class="card mb-3">
+                <div class="card-body">
+                    <div class="row align-items-center">
+
+                        <div class="col-md-2">
+                            <img src="https://m.media-amazon.com/images/I/91PqrERDocL._AC_SL1500_.jpg"
+                                class="img-fluid rounded" alt="product">
+                        </div>
+
+                        <div class="col-md-4">
+                            <h5 class="mb-1">Bed Throws</h5>
+                            <small class="text-muted"></small>
+                        </div>
+
+                        <div class="col-md-3 text-center">
+                            <div class="btn-group">
+                                <button class="btn btn-sm btn-outline-secondary mr-3" (click)="decreaseQty()">−</button>
+
+                                <span class="btn btn-sm btn-light">{{ quantity }}</span>
+
+                                <button class="btn btn-sm btn-outline-secondary ml-3" (click)="increaseQty()">+</button>
+                            </div>
+                            <h4>Total Price: ₹ {{ totalAmount }}</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <h5>Total</h5>
+                        <h5 (click)="onPayAdd()">₹ {{totalAmount}}</h5>
+                    </div>
+
+                    <div class="d-flex justify-content-between">
+                        <button class="btn btn-success mt-3" (click)="onPayment()">
+                            Proceed to Checkout
+                        </button>
+                        <button class="btn btn-danger mt-3" (click)="onCancel()">
+                            cancel
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
